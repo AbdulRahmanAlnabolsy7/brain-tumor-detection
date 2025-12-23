@@ -1,0 +1,1 @@
+e:/projects/cv_project/cv_env/Scripts/Activate.ps1

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Brain Tumor Detection</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-overlay"></div>
+
+    <div class="app-container">
+        <h1>Brain Tumor Detection</h1>
+        <p class="subtitle">AI-based MRI Image Analysis</p>
+
+        <div class="upload-section">
+            <label for="imageInput" class="upload-btn">
+                Upload Image
+            </label>
+            <input type="file" id="imageInput" accept="image/*">
+
+            <button id="predictBtn" class="predict-btn">
+                Predict
+            </button>
+        </div>
+
+        <div class="image-preview">
+            <img id="previewImg" alt="">
+        </div>
+
+        <div class="result-section">
+            <p id="resultText"></p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
