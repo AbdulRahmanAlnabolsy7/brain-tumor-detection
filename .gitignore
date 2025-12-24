@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+cv_env/
+
+# Dataset
+dataset/
+data/
+*.jpg
+*.png
+*.jpeg
+
+# Model weights
+*.pth
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
